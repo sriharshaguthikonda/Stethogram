@@ -1,0 +1,25 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/Stethogram",
+    "generatedAt":  "2026-06-01T06:11:57.9921557Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  2,
+    "totalBytes":  773838,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "a13cefb8d09e1cca9bb6cc5093f7140df04ecf08",
+                     "path":  ".repo-intel/branches/remote-origin/master__a13cefb8d09e/repo-map-full.json",
+                     "bytes":  383555
+                 },
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/upstream/master",
+                     "commit":  "a13cefb8d09e1cca9bb6cc5093f7140df04ecf08",
+                     "path":  ".repo-intel/branches/remote-upstream/master__a13cefb8d09e/repo-map-full.json",
+                     "bytes":  383555
+                 }
+             ]
+}
